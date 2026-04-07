@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #18181b;
+  --color-sand: #ffffff;
+  --color-gold: #a1a1aa;
+  --color-accent: #71717a;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-navy font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-light tracking-tight;
+  }
+}
+
+.section-padding {
+  @apply py-20 px-6 md:px-12 lg:px-24;
+}
